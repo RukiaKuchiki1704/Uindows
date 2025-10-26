@@ -1,0 +1,16 @@
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\bin\Debug\net8.0-windows\UindowsDemo.exe
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\bin\Debug\net8.0-windows\colors.json
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\bin\Debug\net8.0-windows\UindowsDemo.deps.json
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\bin\Debug\net8.0-windows\UindowsDemo.runtimeconfig.json
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\bin\Debug\net8.0-windows\UindowsDemo.dll
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\bin\Debug\net8.0-windows\UindowsDemo.pdb
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\obj\Debug\net8.0-windows\UindowsDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\obj\Debug\net8.0-windows\UindowsDemo.AssemblyInfoInputs.cache
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\obj\Debug\net8.0-windows\UindowsDemo.AssemblyInfo.cs
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\obj\Debug\net8.0-windows\UindowsDemo.csproj.CoreCompileInputs.cache
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\obj\Debug\net8.0-windows\UindowsDemo.sourcelink.json
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\obj\Debug\net8.0-windows\UindowsDemo.dll
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\obj\Debug\net8.0-windows\refint\UindowsDemo.dll
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\obj\Debug\net8.0-windows\UindowsDemo.pdb
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\obj\Debug\net8.0-windows\UindowsDemo.genruntimeconfig.cache
+C:\Users\shubham\Uindows\windows-port\demo-app\UindowsDemo\obj\Debug\net8.0-windows\ref\UindowsDemo.dll
